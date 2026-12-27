@@ -4,7 +4,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import {
   ProfileHeader,
   InfoCard,
-  EditProfleModel,
+  EditProfileModal,
   ContactInfo,
   ActionButton,
 } from "./components";
@@ -135,7 +135,7 @@ export default function App() {
           />
         </View>
       </ScrollView>
-      <EditProfleModel
+      <EditProfileModal
         visible={modalVisible}
         profile={profile}
         onClose={() => setModalVisible(false)}
