@@ -69,3 +69,18 @@ npx expo start
 O. Habeeb
 
 GitHub: https://github.com/ohabeeb
+
+
+## Application Screenshots
+
+### 1. Profile Home Screen
+
+![Profile Home](screenshots/profile-home.png)
+
+### 2. Edit Profile
+
+![Edit Profile](screenshots/edit-profile.png)
+
+### 3. Updated Profile
+
+![Updated Profile](screenshots/updated-profile.png)
